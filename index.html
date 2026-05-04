@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Garden Bed Manager</title>
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-inner">
+        <span class="header-icon">🌱</span>
+        <h1>Garden Bed Manager</h1>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <aside class="plant-library">
+        <h2 class="sidebar-title">Plant Library</h2>
+        <div class="search-wrap">
+          <input
+            type="text"
+            id="plant-search"
+            class="search-input"
+            placeholder="Search plants…"
+            autocomplete="off"
+          />
+        </div>
+        <div id="plant-list" class="plant-list"></div>
+      </aside>
+
+      <section class="bed-section">
+        <div id="bed-header" class="bed-header"></div>
+        <div class="bed-frame">
+          <div id="bed-label-top" class="bed-label bed-label-top"></div>
+          <div class="bed-inner">
+            <div id="bed-label-side" class="bed-label bed-label-side"></div>
+            <div id="bed-container" class="bed-container"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

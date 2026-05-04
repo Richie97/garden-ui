@@ -1,0 +1,9 @@
+services:
+  garden-ui:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      # Bind mount so state.json is visible in File Station
+      - ./data:/app/server/data
+    restart: unless-stopped
