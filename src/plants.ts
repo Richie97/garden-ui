@@ -138,6 +138,24 @@ export const PLANTS: PlantType[] = [
     recommendedCells: 2,
     description: 'Full sun · 70–85 days',
   },
+  {
+    id: 'broccoli',
+    name: 'Broccoli',
+    emoji: '🥦',
+    color: '#5aaa6a',
+    spacingInches: 18,
+    recommendedCells: 2,
+    description: 'Full sun · 80–100 days',
+  },
+  {
+    id: 'okra',
+    name: 'Okra',
+    emoji: '🌿',
+    color: '#6aaf5a',
+    spacingInches: 12,
+    recommendedCells: 1,
+    description: 'Full sun · 50–65 days',
+  },
   // Herbs
   {
     id: 'basil',
